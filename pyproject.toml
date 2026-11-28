@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mnist-cnn-classifier"
+version = "1.0.0"
+description = "MNIST handwritten digit classification with CNNs (TensorFlow/Keras)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["tensorflow>=2.16", "numpy", "matplotlib", "scikit-learn", "pillow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
